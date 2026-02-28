@@ -1,0 +1,25 @@
+<div class="test-container">
+  <mat-form-field>
+    <mat-label>Enter a character</mat-label>
+    <input matInput [(ngModel)]="character" maxlength="1" (keyup.enter)="generate()" />
+  </mat-form-field>
+
+  <button mat-raised-button color="primary" (click)="generate()">Generate</button>
+
+  @if (renderedSvg) {
+    <div class="svg-output" [innerHTML]="renderedSvg"></div>
+  }
+
+  <hr />
+
+  <mat-form-field>
+    <mat-label>Enter text</mat-label>
+    <textarea matInput [(ngModel)]="text" rows="3"></textarea>
+  </mat-form-field>
+
+  <button mat-raised-button color="primary" (click)="generateText()">Generate Text</button>
+
+  @if (renderedText) {
+    <div class="text-output" [innerHTML]="renderedText"></div>
+  }
+</div>

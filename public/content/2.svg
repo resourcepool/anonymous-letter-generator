@@ -1,0 +1,26 @@
+<svg viewBox="0 0 660 100" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0,0)">
+    <polygon points="12,15 95,8 90,88 20,95 5,50" fill="#2A9D8F" />
+    <text x="50" y="72" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="70" fill="#F1FAEE">2</text>
+  </g>
+  <g transform="translate(110,0)">
+    <polygon points="10,5 92,12 85,92 12,85" fill="#E76F51" />
+    <text x="50" y="75" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="85" fill="#264653" font-weight="bold">2</text>
+  </g>
+  <g transform="translate(220,0)">
+    <polygon points="15,10 88,5 95,95 10,80 5,45" fill="#457B9D" />
+    <text x="50" y="70" text-anchor="middle" font-family="'Playfair Display', serif" font-size="75" fill="#FFFFFF" font-style="italic">2</text>
+  </g>
+  <g transform="translate(330,0)">
+    <polygon points="5,0 90,2 85,95 15,88" fill="#E9C46A" />
+    <text x="50" y="68" text-anchor="middle" font-family="Impact, sans-serif" font-size="78" fill="#1D3557">2</text>
+  </g>
+  <g transform="translate(440,0)">
+    <polygon points="12,10 85,10 92,82 25,98 8,40" fill="#1D3557" />
+    <text x="50" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="68" fill="#A8DADC" font-weight="900">2</text>
+  </g>
+  <g transform="translate(550,0)">
+    <polygon points="10,8 95,20 80,95 5,82" fill="#F4A261" />
+    <text x="50" y="78" text-anchor="middle" font-family="'Times New Roman', Times, serif" font-size="82" fill="#E63946">2</text>
+  </g>
+</svg>

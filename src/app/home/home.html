@@ -1,0 +1,33 @@
+<div class="home-container">
+  <h1>Anonymous Letter Generator</h1>
+
+  <mat-form-field class="text-field">
+    <mat-label>Write your letter</mat-label>
+    <textarea
+      matInput
+      [(ngModel)]="text"
+      (ngModelChange)="onTextChange($event)"
+      rows="5"
+      placeholder="Type your message here..."
+    ></textarea>
+  </mat-form-field>
+
+  @if (renderedSvg) {
+    <div class="actions">
+      <button mat-raised-button color="primary" (click)="downloadPng()">
+        <mat-icon>download</mat-icon>
+        Download PNG
+      </button>
+      <button mat-raised-button (click)="print()">
+        <mat-icon>print</mat-icon>
+        Print
+      </button>
+      <button mat-raised-button (click)="regenerate()">
+        <mat-icon>refresh</mat-icon>
+        Regenerate
+      </button>
+    </div>
+
+    <div class="svg-output" #svgContainer [innerHTML]="renderedSvg"></div>
+  }
+</div>
